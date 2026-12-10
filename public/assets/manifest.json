@@ -1,0 +1,192 @@
+[
+  {
+    "id": "foil",
+    "name": "first commit foil",
+    "kind": "sticker",
+    "src": "./assets/shared/stickers/foil.webp",
+    "thumb": "./assets/thumbnails/foil.webp",
+    "width": 2897,
+    "height": 447,
+    "shared": true
+  },
+  {
+    "id": "terminal",
+    "name": "git checkout",
+    "kind": "sticker",
+    "src": "./assets/shared/stickers/terminal.webp",
+    "thumb": "./assets/thumbnails/terminal.webp",
+    "width": 1687,
+    "height": 687,
+    "shared": true
+  },
+  {
+    "id": "love",
+    "name": "i love bsp",
+    "kind": "sticker",
+    "src": "./assets/shared/stickers/love.webp",
+    "thumb": "./assets/thumbnails/love.webp",
+    "width": 1404,
+    "height": 1228,
+    "shared": true
+  },
+  {
+    "id": "ink",
+    "name": "spoons in ink",
+    "kind": "sticker",
+    "src": "./assets/shared/stickers/ink.webp",
+    "thumb": "./assets/thumbnails/ink.webp",
+    "width": 1123,
+    "height": 705,
+    "shared": true
+  },
+  {
+    "id": "rainbow",
+    "name": "rainbow spoons",
+    "kind": "sticker",
+    "src": "./assets/shared/stickers/rainbow.webp",
+    "thumb": "./assets/thumbnails/rainbow.webp",
+    "width": 1028,
+    "height": 611,
+    "shared": true
+  },
+  {
+    "id": "menu",
+    "name": "hq dinner menu",
+    "kind": "memorabilia",
+    "src": "./assets/demo/dinner-menu.webp",
+    "thumb": "./assets/thumbnails/menu.webp",
+    "width": 1442,
+    "height": 2112,
+    "shared": false
+  },
+  {
+    "id": "certificate",
+    "name": "participant certificate",
+    "kind": "certificate",
+    "src": "./assets/demo/certificate.webp",
+    "thumb": "./assets/thumbnails/certificate.webp",
+    "width": 2097,
+    "height": 1513,
+    "shared": false
+  },
+  {
+    "id": "photo-group",
+    "name": "four at first commit",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-group.webp",
+    "thumb": "./assets/thumbnails/photo-group.webp",
+    "width": 1390,
+    "height": 1729,
+    "shared": false
+  },
+  {
+    "id": "photo-duo-alt",
+    "name": "heart to heart",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-duo-alt.webp",
+    "thumb": "./assets/thumbnails/photo-duo-alt.webp",
+    "width": 1528,
+    "height": 1870,
+    "shared": false
+  },
+  {
+    "id": "photo-neon",
+    "name": "under the neon",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-neon.webp",
+    "thumb": "./assets/thumbnails/photo-neon.webp",
+    "width": 1460,
+    "height": 1810,
+    "shared": false
+  },
+  {
+    "id": "photo-trio",
+    "name": "trio heart pose",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-trio.webp",
+    "thumb": "./assets/thumbnails/photo-trio.webp",
+    "width": 1221,
+    "height": 1505,
+    "shared": false
+  },
+  {
+    "id": "photo-duo",
+    "name": "duo heart pose",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-duo.webp",
+    "thumb": "./assets/thumbnails/photo-duo.webp",
+    "width": 1369,
+    "height": 1717,
+    "shared": false
+  },
+  {
+    "id": "photo-dinner",
+    "name": "dinner together",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-dinner.webp",
+    "thumb": "./assets/thumbnails/photo-dinner.webp",
+    "width": 1347,
+    "height": 1695,
+    "shared": false
+  },
+  {
+    "id": "photo-trio-alt",
+    "name": "the trio",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-trio-alt.webp",
+    "thumb": "./assets/thumbnails/photo-trio-alt.webp",
+    "width": 1220,
+    "height": 1504,
+    "shared": false
+  },
+  {
+    "id": "photo-two",
+    "name": "a milan duo",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-two.webp",
+    "thumb": "./assets/thumbnails/photo-two.webp",
+    "width": 1361,
+    "height": 1662,
+    "shared": false
+  },
+  {
+    "id": "photo-all",
+    "name": "the whole group",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-all.webp",
+    "thumb": "./assets/thumbnails/photo-all.webp",
+    "width": 1253,
+    "height": 1549,
+    "shared": false
+  },
+  {
+    "id": "photo-heart-first",
+    "name": "trio heart \u00b7 first scan",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-heart-first.webp",
+    "thumb": "./assets/thumbnails/photo-heart-first.webp",
+    "width": 1043,
+    "height": 1283,
+    "shared": false
+  },
+  {
+    "id": "photo-dinner-first",
+    "name": "dinner table \u00b7 first scan",
+    "kind": "photo",
+    "src": "./assets/demo/polaroids/photo-dinner-first.webp",
+    "thumb": "./assets/thumbnails/photo-dinner-first.webp",
+    "width": 1505,
+    "height": 1560,
+    "shared": false
+  },
+  {
+    "id": "pass",
+    "name": "participant pass",
+    "kind": "memorabilia",
+    "src": "./assets/demo/pass.webp",
+    "thumb": "./assets/thumbnails/pass.webp",
+    "width": 1142,
+    "height": 1888,
+    "shared": false
+  }
+]

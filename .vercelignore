@@ -1,0 +1,6 @@
+.local-assets/
+.local-test/
+test-results/
+playwright-report/
+*.pdf
+photo_*.jpg
